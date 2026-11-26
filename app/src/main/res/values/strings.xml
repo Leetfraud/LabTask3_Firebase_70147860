@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">UOL Lost &amp; Found</string>
+    <string name="board_title">UOL Lost &amp; Found Board</string>
+    <string name="board_subtitle">Tap a card to mark the item as Returned</string>
+    <string name="post_an_item">Post an Item</string>
+    <string name="empty_board">No items posted yet</string>
+
+    <string name="post_title">Post an Item</string>
+    <string name="hint_item_name">Item name (e.g. Black wallet)</string>
+    <string name="hint_location">Location (e.g. Cafeteria)</string>
+    <string name="hint_contact">Contact (phone or email)</string>
+    <string name="label_type">Type</string>
+    <string name="type_lost">Lost</string>
+    <string name="type_found">Found</string>
+    <string name="post_item">Post Item</string>
+    <string name="posting">Posting…</string>
+</resources>

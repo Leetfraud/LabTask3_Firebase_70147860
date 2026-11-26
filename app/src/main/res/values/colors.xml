@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1E3A8A</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="background">#F3F4F6</color>
+    <color name="card_open">#FFFFFF</color>
+    <color name="card_returned">#E5E7EB</color>
+    <color name="text_main">#111827</color>
+    <color name="text_muted">#6B7280</color>
+    <color name="lost">#DC2626</color>
+    <color name="found">#16A34A</color>
+    <color name="open">#2563EB</color>
+    <color name="returned">#6B7280</color>
+</resources>
